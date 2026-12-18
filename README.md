@@ -2,7 +2,7 @@
 
 A command-line shopping app for a Gundam model store, written in Python. Customers browse five product categories, add kits to a cart, edit or remove items, and check out with a membership discount and GST on a formatted receipt.
 
-Group project for the Diploma in AI & Data Engineering (Nanyang Polytechnic), by **Habib** (group leader), **Ryan Yong** and **Alexander**.
+Project for the Diploma in AI & Data Engineering (Nanyang Polytechnic)
 
 ---
 
@@ -86,10 +86,3 @@ The cart is a dictionary that maps each item name to `[price, quantity]`.
 - **Integration testing:** functions were then tested together to catch problems between them
 - **Usability testing:** real users tried the program. One found the output hard to read, so the display was reformatted to be clearer
 
-## Team
-
-| Member | Contributions |
-|---|---|
-| **Habib** (group leader) | Assigned and tracked tasks; tested the program thoroughly and fixed coding and logic errors |
-| **Alexander** | Planned the outline and structure of the code; made a flowchart and broke the work into smaller tasks |
-| **Ryan Yong** | Improved the user experience: formatting, indentation, consistent naming, clear output and error messages, comments and documentation |
